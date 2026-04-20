@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GPBBSR Login</title>
+<link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<h1 class="college-name">Government Polytechnic Bhubaneswar</h1>
+<p style="text-align:center; color:white;">
+<i>WELCOME TO ONLINE FEEDBACK SYSTEM</i>
+</p>
+
+<div class="container">
+
+<div class="form-box">
+
+<img src="logo.jpeg" class="logo">
+
+<h2>Login</h2>
+
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p>New user? <a href="signup.html">Signup</a></p>
+
+</div>
+
+</div>
+
+<!-- ADMIN POPUP -->
+<div id="adminPopup" class="admin-popup">
+
+<div class="admin-box">
+
+<h2>Admin Login 🔐</h2>
+
+<input type="text" id="adminEmail" placeholder="Email">
+<input type="password" id="adminPass" placeholder="Password">
+<input type="password" id="secret" placeholder="Secret Code">
+
+<button onclick="adminLogin()">Login</button>
+
+</div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    animation: bgSlide 10s infinite;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgSlide {
+    0% {
+        background: #4415b0;
+    }
+    50% {
+        background: #331068;
+    }
+    100% {
+        background: #290e9f;
+    }
+}
+
+/* COLLEGE NAME */
+.college-name {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+/* CENTER CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+/* FORM BOX */
+.form-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* LOGO */
+.logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* INPUT */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #2f108a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2575fc;
+    transform: scale(1.03);
+}
+
+/* TEXT */
+p {
+    color: white;
+    cursor: pointer;
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ================= ADMIN POPUP ================= */
+
+/* OVERLAY (IMPORTANT FIX HERE) */
+.admin-popup {
+    display: none; /* ❗ MUST BE NONE */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+
+    /* CENTERING */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* ADMIN BOX */
+.admin-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 25px black;
+    animation: fadeIn 0.5s ease;
+}
+
+/* ADMIN TITLE */
+.admin-box h2 {
+    margin-bottom: 15px;
+    color: #2f108a;
+}
+
+/* ADMIN INPUT */
+.admin-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ADMIN BUTTON */
+.admin-box button {
+    width: 100%;
+    padding: 10px;
+    background: #2f108a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.admin-box button:hover {
+    background: #2575fc;
+}

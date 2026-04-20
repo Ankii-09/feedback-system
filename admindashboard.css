@@ -1,0 +1,99 @@
+body{
+background:#020617;
+color:white;
+font-family:Arial;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:50px;
+margin:20px;
+}
+
+.stats h3{
+background:#1e293b;
+padding:15px 25px;
+border-radius:10px;
+}
+
+/* CHART SECTION */
+
+.charts{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.chart-box{
+background:#1e293b;
+padding:15px;
+border-radius:12px;
+text-align:center;
+}
+
+canvas{
+background:white;
+border-radius:10px;
+padding:10px;
+width:350px !important;
+height:280px !important;
+}
+
+/* PDF BUTTON */
+
+.pdf-buttons{
+text-align:center;
+margin:20px;
+}
+
+button{
+padding:10px 15px;
+background:#2563eb;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:5px;
+margin:5px;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+background:#1e293b;
+}
+
+th,td{
+padding:10px;
+border:1px solid #334155;
+text-align:center;
+}
+
+th{
+background:#334155;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+.charts{
+flex-direction:column;
+align-items:center;
+}
+}

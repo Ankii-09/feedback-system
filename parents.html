@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Parents Feedback</title>
+<link rel="stylesheet" href="parents.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<h2>Parents Feedback</h2>
+</nav>
+
+<a href="index.html" class="back-btn">←</a>
+
+<section class="feedback-form">
+
+<h2>Parents Feedback Form</h2>
+
+<form id="parentForm">
+
+<label>Name of the Parent / Guardian</label>
+<input type="text" id="name">
+
+<label>Name of the Student</label>
+<input type="text" id="student">
+
+<label>Semester</label>
+<select id="semester">
+<option value="">Select</option>
+<option>1st sem</option>
+<option>2nd sem</option>
+<option>3rd sem</option>
+<option>4th sem</option>
+<option>5th sem</option>
+<option>6th sem</option>
+</select>
+
+<label>Academic Year</label>
+<input type="text" id="year">
+
+<label>Branch</label>
+<select id="branch">
+<option value="">Select</option>
+<option>Information Technology</option>
+<option>CE&IoT</option>
+<option>Electrical</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>Electronics and Telecommunication</option>
+<option>MOM</option>
+<option>Beauty Culture</option>
+<option>Pharmacy</option>
+</select>
+
+<!-- QUESTIONS -->
+
+<label>1. Teaching Learning Methodology</label>
+<div class="radio-group">
+<label><input type="radio" name="q1" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q1" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q1" value="Good"> Good</label>
+<label><input type="radio" name="q1" value="Average"> Average</label>
+</div>
+
+<label>2. Student Interaction</label>
+<div class="radio-group">
+<label><input type="radio" name="q2" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q2" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q2" value="Good"> Good</label>
+<label><input type="radio" name="q2" value="Average"> Average</label>
+</div>
+
+<label>3. Academic Facilities</label>
+<div class="radio-group">
+<label><input type="radio" name="q3" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q3" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q3" value="Good"> Good</label>
+<label><input type="radio" name="q3" value="Average"> Average</label>
+</div>
+
+<label>4. Student Discipline</label>
+<div class="radio-group">
+<label><input type="radio" name="q4" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q4" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q4" value="Good"> Good</label>
+<label><input type="radio" name="q4" value="Average"> Average</label>
+</div>
+
+<label>5. Overall Facilities</label>
+<div class="radio-group">
+<label><input type="radio" name="q5" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q5" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q5" value="Good"> Good</label>
+<label><input type="radio" name="q5" value="Average"> Average</label>
+</div>
+
+<label>6. Career Guidance</label>
+<div class="radio-group">
+<label><input type="radio" name="q6" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q6" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q6" value="Good"> Good</label>
+<label><input type="radio" name="q6" value="Average"> Average</label>
+</div>
+
+<label>7. Placement Drive</label>
+<div class="radio-group">
+<label><input type="radio" name="q7" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q7" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q7" value="Good"> Good</label>
+<label><input type="radio" name="q7" value="Average"> Average</label>
+</div>
+
+<label>8. Internship</label>
+<div class="radio-group">
+<label><input type="radio" name="q8" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q8" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q8" value="Good"> Good</label>
+<label><input type="radio" name="q8" value="Average"> Average</label>
+</div>
+
+<label>9. Extracurricular Activities</label>
+<div class="radio-group">
+<label><input type="radio" name="q9" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q9" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q9" value="Good"> Good</label>
+<label><input type="radio" name="q9" value="Average"> Average</label>
+</div>
+
+<label>10. Curriculum Satisfaction</label>
+<div class="radio-group">
+<label><input type="radio" name="q10" value="Excellent"> Excellent</label>
+<label><input type="radio" name="q10" value="Very Good"> Very Good</label>
+<label><input type="radio" name="q10" value="Good"> Good</label>
+<label><input type="radio" name="q10" value="Average"> Average</label>
+</div>
+
+<!-- STAR -->
+
+<label>Rating</label>
+<div class="stars">
+<span data-value="1">★</span>
+<span data-value="2">★</span>
+<span data-value="3">★</span>
+<span data-value="4">★</span>
+<span data-value="5">★</span>
+</div>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+<h2>Parents Reviews</h2>
+<div id="reviewList"></div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+<h2>College Activities</h2>
+<div class="photos">
+<img src="college1.jpeg">
+<img src="college2.jpeg">
+<img src="gpbbsr.jpeg">
+<img src="make in india(2).jpeg">
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Government Polytechnic Bhubaneswar</p>
+</footer>
+
+<script src="parents.js"></script>
+
+</body>
+</html>

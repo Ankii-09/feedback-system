@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="adminDashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>📊 Admin Dashboard</h1>
+
+<!-- STATS -->
+<div class="stats">
+<h3>Parents: <span id="parentCount"></span></h3>
+<h3>Exit Students: <span id="exitCount"></span></h3>
+</div>
+
+<!-- CHARTS -->
+<div class="charts">
+
+<div class="chart-box">
+<h3>Overall Distribution</h3>
+<canvas id="pieChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h3>Ratings Analysis</h3>
+<canvas id="ratingChart"></canvas>
+</div>
+
+</div>
+
+<!-- PDF -->
+<div class="pdf-buttons">
+<button onclick="downloadParentPDF()">📄 Parents Report</button>
+<button onclick="downloadExitPDF()">📄 Exit Report</button>
+</div>
+
+<!-- TABLE -->
+<h2>Users Feedback</h2>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Date</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="tableData"></tbody>
+</table>
+
+<script src="adminDashboard.js"></script>
+
+</body>
+</html>

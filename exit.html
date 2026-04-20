@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Exit Student Feedback</title>
+<link rel="stylesheet" href="exit.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<h2>Exit Student Feedback</h2>
+</nav>
+
+<a href="index.html" class="back-btn">←</a>
+
+<section class="feedback-form">
+
+<h2>Exit Student Feedback Form</h2>
+
+<!-- PROGRESS BAR -->
+<div class="progress-box">
+<div id="progressBar"></div>
+</div>
+
+<form id="exitForm">
+
+<label>Name of Student</label>
+<input type="text" id="student">
+
+<label>Year of Passing</label>
+<select id="passout">
+<option value="">Select</option>
+<option>2026</option>
+<option>2025</option>
+<option>2024</option>
+<option>2023</option>
+<option>2022</option>
+</select>
+
+<label>Branch</label>
+<select id="branch">
+<option value="">Select</option>
+<option>IT</option>
+<option>CE&IoT</option>
+<option>Electrical</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>ETC</option>
+</select>
+
+<!-- QUESTIONS -->
+<div id="questions"></div>
+
+<label>Rating</label>
+<div class="stars">
+<span data-value="1">★</span>
+<span data-value="2">★</span>
+<span data-value="3">★</span>
+<span data-value="4">★</span>
+<span data-value="5">★</span>
+</div>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+</section>
+
+<!-- REVIEWS SECTION -->
+
+<section class="reviews">
+
+<h2>Student Reviews</h2>
+<div id="reviewList"></div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<h2>College Activities</h2>
+
+<div class="photos">
+<img src="college1.jpeg">
+<img src="college2.jpeg">
+<img src="gpbbsr.jpeg">
+<img src="make in india(2).jpeg">
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Government Polytechnic Bhubaneswar</p>
+</footer>
+
+<script src="exit.js"></script>
+
+</body>
+</html>

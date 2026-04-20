@@ -1,0 +1,133 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+.navbar{
+background:#8902e9;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.back-btn{
+position:fixed;
+top:20px;
+left:20px;
+background:#8902e9;
+color:white;
+padding:10px;
+border-radius:50%;
+text-decoration:none;
+}
+
+.feedback-form{
+width:60%;
+margin:30px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+label{
+display:block;
+margin-top:15px;
+}
+
+.radio-group{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin-top:5px;
+}
+
+.radio-group label{
+background:#eee;
+padding:6px 10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.radio-group label:hover{
+background:#8902e9;
+color:white;
+}
+
+/* PROGRESS */
+
+.progress-box{
+width:100%;
+height:10px;
+background:#ddd;
+margin:10px 0;
+}
+
+#progressBar{
+height:10px;
+width:0%;
+background:#8902e9;
+}
+
+/* STAR */
+
+.stars span{
+font-size:30px;
+cursor:pointer;
+color:gray;
+}
+
+.stars span.active{
+color:gold;
+}
+
+button{
+margin-top:20px;
+padding:10px;
+width:100%;
+background:#8902e9;
+color:white;
+border:none;
+}
+
+/* REVIEWS */
+
+.reviews{
+width:80%;
+margin:auto;
+}
+
+.review-card{
+background:white;
+padding:15px;
+margin:15px;
+border-radius:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+text-align:center;
+margin:40px;
+}
+
+.photos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+}
+
+.photos img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+/* FOOTER */
+
+footer{
+background:#8902e9;
+color:white;
+text-align:center;
+padding:15px;
+}
